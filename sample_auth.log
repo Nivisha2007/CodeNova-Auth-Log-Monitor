@@ -1,0 +1,10 @@
+Dec  5 09:10:01 lab-server sshd[1201]: Failed password for nivisha from 192.0.2.10 port 50101 ssh2
+Dec  5 09:10:20 lab-server sshd[1202]: Failed password for nivisha from 192.0.2.10 port 50102 ssh2
+Dec  5 09:10:40 lab-server sshd[1203]: Failed password for nivisha from 192.0.2.10 port 50103 ssh2
+Dec  5 09:11:00 lab-server sshd[1204]: Failed password for nivisha from 192.0.2.10 port 50104 ssh2
+Dec  5 09:11:20 lab-server sshd[1205]: Failed password for nivisha from 192.0.2.10 port 50105 ssh2
+Dec  5 02:15:10 lab-server sshd[1301]: Failed password for invalid user admin from 198.51.100.23 port 51001 ssh2
+Dec  5 02:15:30 lab-server sshd[1302]: Failed password for invalid user admin from 198.51.100.23 port 51002 ssh2
+Dec  5 02:16:00 lab-server sshd[1303]: Failed password for root from 198.51.100.23 port 51003 ssh2
+Dec  5 10:30:00 lab-server sshd[1401]: Accepted password for nivisha from 192.0.2.15 port 52001 ssh2
+Dec  5 11:45:00 lab-server sshd[1402]: Failed password for guest from 203.0.113.8 port 53001 ssh2
